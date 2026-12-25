@@ -1,0 +1,29 @@
+name: Sugestão de melhoria
+description: Compartilhe uma ideia para melhorar o BETV.
+title: "[Sugestão]: "
+labels: ["sugestão"]
+body:
+  - type: markdown
+    attributes:
+      value: "Não inclua dados pessoais ou informações privadas."
+  - type: textarea
+    id: problem
+    attributes:
+      label: O que poderia melhorar?
+      description: Explique a necessidade ou dificuldade percebida.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Como você imagina a melhoria?
+      description: Conte sua ideia e como ela ajudaria os fãs.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Contexto adicional
+      description: Página, dispositivo ou exemplo público (opcional).
+    validations:
+      required: false
