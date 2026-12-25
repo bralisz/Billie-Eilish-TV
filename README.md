@@ -25,4 +25,10 @@ O BETV reúne conteúdos da Billie Eilish e uma comunidade de fãs em uma experi
 - [Equipe e participação](docs/TEAM.md)
 - [Perguntas frequentes](docs/FAQ.md)
 
+## Wiki, versões e pacotes
+
+- [Wiki pública do BETV](wiki/Home.md)
+- [Histórico de releases e notas de versão](releases/README.md)
+- [Informações sobre pacotes públicos](packages/README.md)
+
 Consulte também: [Como contribuir](CONTRIBUTING.md) · [Segurança](SECURITY.md) · [Licença](LICENSE.md)
