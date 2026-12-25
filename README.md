@@ -10,3 +10,19 @@
 </p>
 
 O BETV reúne conteúdos da Billie Eilish e uma comunidade de fãs em uma experiência inspirada nos serviços de streaming.
+
+## Transparência e informações públicas
+
+- [Sobre o projeto](docs/ABOUT.md)
+- [Tecnologias utilizadas](docs/tecnologias.md)
+- [Estatísticas públicas](docs/estatisticas.md)
+- [Política de privacidade](docs/privacidade.md)
+- [Funcionalidades](docs/funcionalidades.md)
+- [Novidades](docs/novidades.md)
+- [Compromisso de transparência](docs/TRANSPARENCY.md)
+- [Direções e melhorias](docs/ROADMAP.md)
+- [Histórico público](docs/CHANGELOG.md)
+- [Equipe e participação](docs/TEAM.md)
+- [Perguntas frequentes](docs/FAQ.md)
+
+Consulte também: [Como contribuir](CONTRIBUTING.md) · [Segurança](SECURITY.md) · [Licença](LICENSE.md)
