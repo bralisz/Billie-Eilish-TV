@@ -32,3 +32,8 @@ O BETV reúne conteúdos da Billie Eilish e uma comunidade de fãs em uma experi
 - [Informações sobre pacotes públicos](packages/README.md)
 
 Consulte também: [Como contribuir](CONTRIBUTING.md) · [Segurança](SECURITY.md) · [Licença](LICENSE.md)
+
+
+## Participar e sugerir melhorias
+
+Você pode [enviar uma sugestão](https://github.com/bralisz/Billie-Eilish-TV/issues/new?template=01-sugestao.yml), [relatar um problema](https://github.com/bralisz/Billie-Eilish-TV/issues/new?template=02-relato-de-problema.yml) ou contribuir com documentação por meio de um [Pull Request](https://github.com/bralisz/Billie-Eilish-TV/compare). Consulte [Como contribuir](CONTRIBUTING.md), o [Código de Conduta](CODE_OF_CONDUCT.md) e a [declaração de acessibilidade](ACCESSIBILITY.md).
