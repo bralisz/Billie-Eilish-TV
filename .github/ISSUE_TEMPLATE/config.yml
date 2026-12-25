@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Site oficial
+    url: https://billieilishtv.site
+    about: Acesse o BETV e seus canais oficiais.
+  - name: Política de segurança
+    url: https://github.com/bralisz/Billie-Eilish-TV/blob/main/SECURITY.md
+    about: Não publique vulnerabilidades ou segredos em Issues abertas.
