@@ -11,3 +11,4 @@ Esta página será atualizada com lançamentos e mudanças relevantes que possam
 - Nova barra de interações nas publicações do feed, adaptada para celulares, tablets e computadores.
 - Visualizações das publicações: a contagem considera fãs autenticados distintos por post a partir desta atualização.
 - Correção da republicação pelos perfis, preservando a página em que o fã está navegando.
+- Conversas e respostas individuais no feed, com navegação entre comentários, organização por curtidas ou data, campo de resposta fixo e contagem de visualizações dos comentários.
